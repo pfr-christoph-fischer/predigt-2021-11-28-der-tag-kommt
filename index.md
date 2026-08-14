@@ -10,9 +10,9 @@ series: Advent 2021
 summary: "Wir tappen im Dunkeln. Wir sehnen uns nach Frieden und Gerechtigkeit. \"Der Tag kommt\", verspricht Gott, der uns immer wieder gezeigt hat, dass er seine Versprechen hält."
 source: pfarrplaner
 source_id: "218@www.pfarrplaner.de"
-cover: cover.jpg
+cover: der-tag-kommt.jpg
 cover_alt: "Titelbild zur Predigt \"Der Tag kommt\"."
-audio: audio.mp3
+audio: der-tag-kommt.mp3
 audio_duration: "8:32"
 legacy_id: 218
 events:
